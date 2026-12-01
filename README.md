@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/TarunThakur007/DsaSolution/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/TarunThakur007/DsaSolution/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/TarunThakur007/DsaSolution/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/TarunThakur007/DsaSolution/tree/master/0263-ugly-number) |
 | [0412-fizz-buzz](https://github.com/TarunThakur007/DsaSolution/tree/master/0412-fizz-buzz) |
 | [0441-arranging-coins](https://github.com/TarunThakur007/DsaSolution/tree/master/0441-arranging-coins) |
 | [0728-self-dividing-numbers](https://github.com/TarunThakur007/DsaSolution/tree/master/0728-self-dividing-numbers) |
